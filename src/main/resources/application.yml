@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: depo_replica
+server:
+  port: 1488
+openweather:
+  api:
+    key: "c33e913fdf0ad837e070bb86e7d734a3"
